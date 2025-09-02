@@ -1,0 +1,12 @@
+{
+    "name": "Vanguard Flowcatalyst chatbot",
+    "version": "0.0.1",
+    "manifest_version": 3,
+    "description": "A browser extension for Vanguard Flowcatalyst chatbot",
+    "icons": {
+        "128": "icons/extension-icon128x128.png"
+    },
+    "action": {
+        "default_popup": "src/index.html"
+    }
+}
